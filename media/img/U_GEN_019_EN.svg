@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Power across discipline boundaries</title><desc id="desc">Electrical input power 24 W; drive; mechanical output 18 W and losses 6 W as separate outputs.</desc>
+<rect width="1000" height="330" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#253241}.heading{font-weight:700;font-size:28px}.lbl{font-size:21px;font-weight:600}.small{font-size:18px}.arrow{stroke:#324a62;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.frame{stroke:#546b80;stroke-width:2;fill:#f9fafb}</style>
+<text class="heading" x="44" y="52">Power across discipline boundaries</text><line x1="44" y1="72" x2="956" y2="72" stroke="#c4cbd3" stroke-width="2"/>
+<rect x="340" y="135" width="225" height="120" rx="14" class="frame"/>
+<path class="arrow" d="M70 195H330 M575 170H915 M575 222H650V267H915"/>
+<polygon points="315,183 335,195 315,207" fill="#324a62"/><polygon points="900,158 920,170 900,182" fill="#324a62"/><polygon points="900,255 920,267 900,279" fill="#324a62"/>
+<text class="lbl" text-anchor="middle" x="198" y="170">Electrical: 24 W</text><text class="lbl" text-anchor="middle" x="452" y="203">Drive</text><text class="lbl" text-anchor="middle" x="748" y="145">Mechanical: 18 W</text><text class="lbl" text-anchor="middle" x="780" y="246">Losses: 6 W</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Power flow in a circuit</title><desc id="desc">Closed DC circuit with voltage source U, resistor R and current I; P = UI at the resistor.</desc>
+<rect width="1000" height="330" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#253241}.heading{font-weight:700;font-size:28px}.lbl{font-size:21px;font-weight:600}.small{font-size:18px}.arrow{stroke:#324a62;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.frame{stroke:#546b80;stroke-width:2;fill:#f9fafb}</style>
+<text class="heading" x="44" y="52">Power flow in a circuit</text><line x1="44" y1="72" x2="956" y2="72" stroke="#c4cbd3" stroke-width="2"/>
+<path class="arrow" d="M260 170H400 M420 170H474 M539 170H740V255H260V170"/>
+<line x1="400" y1="145" x2="400" y2="195" stroke="#324a62" stroke-width="4"/><line x1="420" y1="155" x2="420" y2="185" stroke="#324a62" stroke-width="3"/>
+<rect x="474" y="148" width="65" height="44" fill="white" stroke="#324a62" stroke-width="4"/>
+<path class="arrow" d="M610 255H695"/><polygon points="680,243 700,255 680,267" fill="#324a62"/>
+<text x="225" y="123" class="lbl">Voltage source U</text><text x="477" y="123" class="lbl">Resistor R</text><text x="635" y="232" class="small" text-anchor="middle">Current I</text><text x="490" y="298" class="lbl" text-anchor="middle">Power P = UI</text>
+</svg>

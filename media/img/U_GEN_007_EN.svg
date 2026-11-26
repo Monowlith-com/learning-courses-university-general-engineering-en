@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Energy transfer and storage</title><desc id="desc">Heat Q; Internal energy U; Work W</desc>
+<rect width="1000" height="330" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#253241}.heading{font-weight:700;font-size:28px}.lbl{font-size:21px;font-weight:600}.small{font-size:18px}.arrow{stroke:#324a62;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.frame{stroke:#546b80;stroke-width:2;fill:#f9fafb}</style>
+<text class="heading" x="44" y="52">Energy transfer and storage</text><line x1="44" y1="72" x2="956" y2="72" stroke="#c4cbd3" stroke-width="2"/>
+<rect x="350" y="132" width="300" height="125" rx="16" class="frame"/>
+<path class="arrow" d="M72 192H340 M660 192H925"/><polygon points="325,180 345,192 325,204" fill="#324a62"/><polygon points="910,180 930,192 910,204" fill="#324a62"/>
+<text class="lbl" text-anchor="middle" x="205" y="171">Heat Q</text><text class="lbl" text-anchor="middle" x="500" y="199">Internal energy U</text><text class="lbl" text-anchor="middle" x="790" y="171">Work W</text>
+</svg>

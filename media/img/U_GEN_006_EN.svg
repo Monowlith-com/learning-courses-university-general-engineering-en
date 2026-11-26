@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Dynamic forces on a mass</title><desc id="desc">Force F; Mass m; Motion x</desc>
+<rect width="1000" height="330" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#253241}.heading{font-weight:700;font-size:28px}.lbl{font-size:21px;font-weight:600}.small{font-size:18px}.arrow{stroke:#324a62;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.frame{stroke:#546b80;stroke-width:2;fill:#f9fafb}</style>
+<text class="heading" x="44" y="52">Dynamic forces on a mass</text><line x1="44" y1="72" x2="956" y2="72" stroke="#c4cbd3" stroke-width="2"/>
+<rect class="frame" x="54" y="142" width="244" height="100" rx="14"/>
+<text class="lbl" x="176.0" y="201" text-anchor="middle">Force F</text>
+<line x1="309" y1="192" x2="365" y2="192" class="arrow"/>
+<polygon points="350,180 367,192 350,204" fill="#324a62"/>
+<rect class="frame" x="377" y="142" width="244" height="100" rx="14"/>
+<text class="lbl" x="499.0" y="201" text-anchor="middle">Mass m</text>
+<line x1="632" y1="192" x2="688" y2="192" class="arrow"/>
+<polygon points="673,180 690,192 673,204" fill="#324a62"/>
+<rect class="frame" x="700" y="142" width="244" height="100" rx="14"/>
+<text class="lbl" x="822.0" y="201" text-anchor="middle">Motion x</text>
+</svg>
