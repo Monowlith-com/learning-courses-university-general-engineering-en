@@ -8,8 +8,8 @@ Structured learning course in English.
 ![language](https://img.shields.io/badge/language-EN-blue?style=flat-square)
 ![level](https://img.shields.io/badge/level-university-blue?style=flat-square)
 ![subject](https://img.shields.io/badge/subject-General%20Engineering-blue?style=flat-square)
-![modules](https://img.shields.io/badge/modules-7-blue?style=flat-square)
-![lessons](https://img.shields.io/badge/lessons-21-blue?style=flat-square)
+![modules](https://img.shields.io/badge/modules-19-blue?style=flat-square)
+![lessons](https://img.shields.io/badge/lessons-82-blue?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square)
 ![Last commit](https://img.shields.io/github/last-commit/monowlith-com/learning-courses-university-general-engineering-en?style=flat-square)
 
@@ -21,7 +21,7 @@ Structured learning course in English.
 
 ## Overview
 
-This course contains 21 lessons in 7 modules. Study in sequence or use the materials for reference, revision and further study. They do not replace formal education or an accredited qualification.
+This course contains 82 lessons in 19 modules. Study in sequence or use the materials for reference, revision and further study. They do not replace formal education or an accredited qualification.
 
 ## Contents
 
@@ -32,7 +32,7 @@ This course contains 21 lessons in 7 modules. Study in sequence or use the mater
 | Field | Meaning |
 |---|---|
 | `document_id` | Unique document identifier across courses |
-| `series_id` | ID of the first course document |
+| `series_id` | ID of the series anchor (numbered structure: course overview) |
 | `series_part` | Consecutive position starting at 1 |
 | `document_version` | Document version |
 | `language`, `study_level` | Language and education level |
@@ -47,7 +47,7 @@ This course contains 21 lessons in 7 modules. Study in sequence or use the mater
 - `data/` – JavaScript data for the reader
 - `media/img/` – course images
 - `docs/` – public documentation
-- `master/` – Markdown lessons, appendices and companion pages
+- `master/` – numbered Markdown documents in reading order: introduction, overview, lessons, study path and sources
 
 </details>
 
